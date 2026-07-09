@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Timer Impostor",
+    "slug": "timer-impostor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#060A08",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#060A08"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.timerimpostor.app"
+    },
+    "android": {
+      "package": "com.timerimpostor.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#060A08",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
